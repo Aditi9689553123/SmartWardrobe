@@ -5,7 +5,7 @@ import streamlit.components.v1 as components
 import pandas as pd
 st.set_page_config(page_title="SmartWardrobe - Premium Golden Logo", page_icon="👗", layout="wide")
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-IMAGE_DIR = BASE_DIR
+IMAGE_DIR = os.path.join(BASE_DIR, "images")
 ASSETS_DIR = os.path.join(BASE_DIR, "assets")
 BRANDING_DIR = os.path.join(ASSETS_DIR, "branding")
 HERO_DIR = os.path.join(ASSETS_DIR, "hero")
